@@ -1,0 +1,259 @@
+                                                                                
+                                                                                
+ B E G I N   A N A L Y S I S                                2026/09/24  19:59:36
+                                                                                
+                                                                                
+ E L E M E N T   F O R M A T I O N                                      19:59:36
+
+
++NUMBER OF JOINT  ELEMENTS FORMED          =         653                        
+
++NUMBER OF SPRING ELEMENTS FORMED          =           0                        
+                                                                                
++Frame  element       0 of     830                                              
++Frame  element     100 of     830                                              
++Frame  element     200 of     830                                              
++Frame  element     300 of     830                                              
++Frame  element     400 of     830                                              
++Frame  element     500 of     830                                              
++Frame  element     600 of     830                                              
++Frame  element     700 of     830                                              
++Frame  element     800 of     830                                              
++Frame  element     830 of     830                                              
++NUMBER OF FRAME  ELEMENTS FORMED          =         830                        
+                                                                                
++Shell  element       0 of     455                                              
++Shell  element     100 of     455                                              
++Shell  element     200 of     455                                              
++Shell  element     300 of     455                                              
++Shell  element     400 of     455                                              
++Shell  element     455 of     455                                              
++NUMBER OF SHELL  ELEMENTS FORMED          =         455                        
+                                                                                
++Weld       0 of       9                                                        
++Constraint       9 of       9                                                  
++NUMBER OF CONSTRAINTS FORMED              =           9                        
+                                                                                
+ REDUCTION OF CONSTRAINTS AND RESTRAINTS:                                       
+ NUMBER OF                                                                      
+   CONSTRAINT MASTER DOF BEFORE REDUCTION  =          27                        
+   COUPLED CONSTRAINT/RESTRAINT MASTER DOF =           0                        
+   CONSTRAINT MASTER DOF AFTER REDUCTION   =          27                        
+                                                                                
+                                                                                
+ E Q U A T I O N   S O L U T I O N                                      19:59:47
+                                                                                
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =        2217                        
+ APPROXIMATE "EFFECTIVE" BAND WIDTH        =          36                        
+                                                                                
+ NUMBER OF EQUATION STORAGE BLOCKS         =           1                        
+ MAXIMUM BLOCK SIZE (8-BYTE TERMS)         =       80277                        
+ SIZE OF STIFFNESS FILE(S) (BYTES)         =     635.840 KB                     
+                                                                                
+ NUMBER OF EQUATIONS TO SOLVE              =        2217                        
+ NUMBER OF STATIC LOAD CASES               =          49                        
+ NUMBER OF ACCELERATION LOADS              =           6                        
+ NUMBER OF NONLINEAR DEFORMATION LOADS     =           0                        
+                                                                                
+ CURRENT P-DELTA ANALYSIS ITERATION        =           0                        
+ MAXIMUM NUMBER OF ITERATIONS ALLOWED      =           1                        
+                                                                                
+ CURRENT  DISPLACEMENT MAGNITUDE           =    0.008249                        
+                                                                                
+                                                                                
+                                                                                
+ B E G I N   P - D E L T A   I T E R A T I O N                          19:59:51
+                                                                                
+                                                                                
+ E L E M E N T   F O R M A T I O N                                      19:59:51
+
+                                                                                
++Frame  element       0 of     830                                              
++Frame  element     100 of     830                                              
++Frame  element     200 of     830                                              
++Frame  element     300 of     830                                              
++Frame  element     400 of     830                                              
++Frame  element     500 of     830                                              
++Frame  element     600 of     830                                              
++Frame  element     700 of     830                                              
++Frame  element     800 of     830                                              
++Frame  element     830 of     830                                              
++NUMBER OF FRAME  ELEMENTS FORMED          =         830                        
+                                                                                
++Shell  element       0 of     455                                              
++Shell  element     100 of     455                                              
++Shell  element     200 of     455                                              
++Shell  element     300 of     455                                              
++Shell  element     400 of     455                                              
++Shell  element     455 of     455                                              
++NUMBER OF SHELL  ELEMENTS FORMED          =         455                        
+                                                                                
+                                                                                
+ E Q U A T I O N   S O L U T I O N                                      19:59:57
+                                                                                
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =        2217                        
+ APPROXIMATE "EFFECTIVE" BAND WIDTH        =          36                        
+                                                                                
+ NUMBER OF EQUATION STORAGE BLOCKS         =           1                        
+ MAXIMUM BLOCK SIZE (8-BYTE TERMS)         =       80277                        
+ SIZE OF STIFFNESS FILE(S) (BYTES)         =     635.840 KB                     
+                                                                                
+ NUMBER OF EQUATIONS TO SOLVE              =        2217                        
+ NUMBER OF STATIC LOAD CASES               =          49                        
+ NUMBER OF ACCELERATION LOADS              =           6                        
+ NUMBER OF NONLINEAR DEFORMATION LOADS     =           0                        
+                                                                                
+ CURRENT P-DELTA ANALYSIS ITERATION        =           1                        
+ MAXIMUM NUMBER OF ITERATIONS ALLOWED      =           1                        
+                                                                                
+ CURRENT  DISPLACEMENT MAGNITUDE           =    0.008248                        
+ RELATIVE DISPLACEMENT CHANGE              =    0.014659                        
+ RELATIVE DISPLACEMENT TOLERANCE           =    0.001000                        
+                                                                                
+ ITERATION DID NOT CONVERGE                                                     
+                                                                                
+                                                                                
+ P - D E L T A   I T E R A T I O N   F A I L E D   ! !                  20:00:01
+                                                                                
+                                                                                
+ E I G E N   A N A L Y S I S                                            20:00:01
+                                                                                
+ NUMBER OF STIFFNESS DEGREES OF FREEDOM    =        2217                        
+ NUMBER OF MASS DEGREES OF FREEDOM         =        1000                        
+ NUMBER OF EIGEN MODES SOUGHT              =          21                        
+ NUMBER OF RESIDUAL-MASS MODES SOUGHT      =           0                        
+ NUMBER OF SUBSPACE VECTORS USED           =          20                        
+                                                                                
+ RELATIVE CONVERGENCE TOLERANCE            =    1.00E-07                        
+ FREQUENCY SHIFT  (CENTER) (CYC/TIME)      =     .000000                        
+ FREQUENCY CUTOFF (RADIUS) (CYC/TIME)      =     .000000                        
+
+ Found mode       1 of      21, Eigenvalue = 2.2958456E+01, Period =    1.311320
+ Found mode       2 of      21, Eigenvalue = 2.4253162E+01, Period =    1.275838
+ Found mode       3 of      21, Eigenvalue = 2.9575785E+01, Period =    1.155345
+ Found mode       4 of      21, Eigenvalue = 1.6997086E+02, Period =    0.481940
+ Found mode       5 of      21, Eigenvalue = 1.7762789E+02, Period =    0.471438
+ Found mode       6 of      21, Eigenvalue = 2.2026282E+02, Period =    0.423359
+ Found mode       7 of      21, Eigenvalue = 4.9300786E+02, Period =    0.282978
+ Found mode       8 of      21, Eigenvalue = 5.2341414E+02, Period =    0.274636
+ Found mode       9 of      21, Eigenvalue = 6.5384292E+02, Period =    0.245721
+ Found mode      10 of      21, Eigenvalue = 8.9504490E+02, Period =    0.210018
+ Found mode      11 of      21, Eigenvalue = 9.4268876E+02, Period =    0.204642
+ Found mode      12 of      21, Eigenvalue = 1.2000194E+03, Period =    0.181378
+ Found mode      13 of      21, Eigenvalue = 1.3452711E+03, Period =    0.171307
+ Found mode      14 of      21, Eigenvalue = 1.4466884E+03, Period =    0.165193
+ Found mode      15 of      21, Eigenvalue = 1.5456311E+03, Period =    0.159818
+ Found mode      16 of      21, Eigenvalue = 2.1662629E+03, Period =    0.134997
+ Found mode      17 of      21, Eigenvalue = 2.5151364E+03, Period =    0.125285
+ Found mode      18 of      21, Eigenvalue = 2.7209003E+03, Period =    0.120455
+ Found mode      19 of      21, Eigenvalue = 3.2315596E+03, Period =    0.110528
+ Found mode      20 of      21, Eigenvalue = 3.5858191E+03, Period =    0.104927
+ Found mode      21 of      21, Eigenvalue = 3.7652633E+03, Period =    0.102396
+                                                                                
+ NUMBER OF EIGEN MODES FOUND               =          21                        
+ NUMBER OF ITERATIONS PERFORMED            =          21                        
+                                                                                
+                                                                                
+ R E S P O N S E - S P E C T R U M   A N A L Y S I S                    20:00:04
+                                                                                
+                                                                                
+ J O I N T   O U T P U T                                                20:00:04
+                                                                                
+                                                                                
+ E L E M E N T   J O I N T - F O R C E   O U T P U T                    20:00:08
+
+                                                                                
++Joint  element       0 of     653                                              
++Joint  element     100 of     653                                              
++Joint  element     200 of     653                                              
++Joint  element     300 of     653                                              
++Joint  element     400 of     653                                              
++Joint  element     500 of     653                                              
++Joint  element     600 of     653                                              
++Joint  element     653 of     653                                              
++NUMBER OF JOINT  ELEMENTS SAVED           =         653                        
+                                                                                
++Frame  element       0 of     830                                              
++Frame  element     100 of     830                                              
++Frame  element     200 of     830                                              
++Frame  element     300 of     830                                              
++Frame  element     400 of     830                                              
++Frame  element     500 of     830                                              
++Frame  element     600 of     830                                              
++Frame  element     700 of     830                                              
++Frame  element     800 of     830                                              
++Frame  element     830 of     830                                              
++NUMBER OF FRAME  ELEMENTS SAVED           =         830                        
+                                                                                
++Shell  element       0 of     455                                              
++Shell  element     100 of     455                                              
++Shell  element     200 of     455                                              
++Shell  element     300 of     455                                              
++Shell  element     400 of     455                                              
++Shell  element     455 of     455                                              
++NUMBER OF SHELL  ELEMENTS SAVED           =         455                        
+                                                                                
+                                                                                
+ E L E M E N T   O U T P U T                                            20:00:22
+
+                                                                                
+                                                                                
+ A N A L Y S I S   C O M P L E T E                          2026/09/24  20:00:22
+                                                                                
+                                                                                
+ C E N T E R S   O F   R I G I D I T Y                                  20:00:29
+                                                                                
+ NUMBER OF LOAD CASES TO SOLVE             =          24                        
+                                                                                
+                                                                                
+ B E G I N   A N A L Y S I S                                2026/09/24  20:00:46
+                                                                                
+                                                                                
+ E L E M E N T   F O R M A T I O N                                      20:00:46
+
+
++NUMBER OF JOINT  ELEMENTS FORMED          =         653                        
+
++NUMBER OF SPRING ELEMENTS FORMED          =           0                        
+                                                                                
+                                                                                
+ L O A D   R E - S O L U T I O N                                        20:00:47
+                                                                                
+ NUMBER OF STATIC LOAD CASES               =          49                        
+                                                                                
+                                                                                
+ E L E M E N T   J O I N T - F O R C E   O U T P U T                    20:00:49
+
+                                                                                
++Joint  element       0 of     653                                              
++Joint  element     100 of     653                                              
++Joint  element     200 of     653                                              
++Joint  element     300 of     653                                              
++Joint  element     400 of     653                                              
++Joint  element     500 of     653                                              
++Joint  element     600 of     653                                              
++Joint  element     653 of     653                                              
++NUMBER OF JOINT  ELEMENTS SAVED           =         653                        
+                                                                                
++Frame  element       0 of     830                                              
++Frame  element     100 of     830                                              
++Frame  element     200 of     830                                              
++Frame  element     300 of     830                                              
++Frame  element     400 of     830                                              
++Frame  element     500 of     830                                              
++Frame  element     600 of     830                                              
++Frame  element     700 of     830                                              
++Frame  element     800 of     830                                              
++Frame  element     830 of     830                                              
++NUMBER OF FRAME  ELEMENTS SAVED           =         830                        
+                                                                                
++Shell  element       0 of     455                                              
++Shell  element     100 of     455                                              
++Shell  element     200 of     455                                              
++Shell  element     300 of     455                                              
++Shell  element     400 of     455                                              
++Shell  element     455 of     455                                              
++NUMBER OF SHELL  ELEMENTS SAVED           =         455                        
+                                                                                
+                                                                                
+ A N A L Y S I S   C O M P L E T E                          2026/09/24  20:01:03

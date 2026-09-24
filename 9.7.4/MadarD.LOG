@@ -1,0 +1,243 @@
+ Program ETABS Version 9.6.0.0                                   File:MadarD.LOG
+                                                                     
+                                                                       
+
+
+ B E G I N   A N A L Y S I S                                2026/09/24  19:59:36
+
+ MAXIMUM MEMORY BLOCK SIZE (BYTES)         =      64.000 MB
+
+
+ E L E M E N T   F O R M A T I O N                                      19:59:36
+
+ NUMBER OF JOINT  ELEMENTS FORMED          =         653
+ NUMBER OF SPRING ELEMENTS FORMED          =           0
+ NUMBER OF FRAME  ELEMENTS FORMED          =         830
+ NUMBER OF SHELL  ELEMENTS FORMED          =         455
+ NUMBER OF CONSTRAINTS FORMED              =           9
+
+ REDUCTION OF CONSTRAINTS AND RESTRAINTS:
+ NUMBER OF
+   CONSTRAINT MASTER DOF BEFORE REDUCTION  =          27
+   COUPLED CONSTRAINT/RESTRAINT MASTER DOF =           0
+   CONSTRAINT MASTER DOF AFTER REDUCTION   =          27
+
+
+ E Q U A T I O N   S O L U T I O N                                      19:59:47
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =        2217
+ APPROXIMATE "EFFECTIVE" BAND WIDTH        =          36
+
+ NUMBER OF EQUATION STORAGE BLOCKS         =           1
+ MAXIMUM BLOCK SIZE (8-BYTE TERMS)         =       80277
+ SIZE OF STIFFNESS FILE(S) (BYTES)         =     635.840 KB
+
+ NUMBER OF EQUATIONS TO SOLVE              =        2217
+ NUMBER OF STATIC LOAD CASES               =          49
+ NUMBER OF ACCELERATION LOADS              =           6
+ NUMBER OF NONLINEAR DEFORMATION LOADS     =           0
+
+ CURRENT P-DELTA ANALYSIS ITERATION        =           0
+ MAXIMUM NUMBER OF ITERATIONS ALLOWED      =           1
+
+ CURRENT  DISPLACEMENT MAGNITUDE           =    0.008249
+
+
+
+ B E G I N   P - D E L T A   I T E R A T I O N                          19:59:51
+
+
+ E L E M E N T   F O R M A T I O N                                      19:59:51
+
+ NUMBER OF FRAME  ELEMENTS FORMED          =         830
+ NUMBER OF SHELL  ELEMENTS FORMED          =         455
+
+
+ E Q U A T I O N   S O L U T I O N                                      19:59:57
+
+ TOTAL NUMBER OF EQUILIBRIUM EQUATIONS     =        2217
+ APPROXIMATE "EFFECTIVE" BAND WIDTH        =          36
+
+ NUMBER OF EQUATION STORAGE BLOCKS         =           1
+ MAXIMUM BLOCK SIZE (8-BYTE TERMS)         =       80277
+ SIZE OF STIFFNESS FILE(S) (BYTES)         =     635.840 KB
+
+ NUMBER OF EQUATIONS TO SOLVE              =        2217
+ NUMBER OF STATIC LOAD CASES               =          49
+ NUMBER OF ACCELERATION LOADS              =           6
+ NUMBER OF NONLINEAR DEFORMATION LOADS     =           0
+
+ CURRENT P-DELTA ANALYSIS ITERATION        =           1
+ MAXIMUM NUMBER OF ITERATIONS ALLOWED      =           1
+
+ CURRENT  DISPLACEMENT MAGNITUDE           =    0.008248
+ RELATIVE DISPLACEMENT CHANGE              =    0.014659
+ RELATIVE DISPLACEMENT TOLERANCE           =    0.001000
+
+ ITERATION DID NOT CONVERGE
+
+
+ P - D E L T A   I T E R A T I O N   F A I L E D   ! !                  20:00:01
+
+
+ E I G E N   A N A L Y S I S                                            20:00:01
+
+ NUMBER OF STIFFNESS DEGREES OF FREEDOM    =        2217
+ NUMBER OF MASS DEGREES OF FREEDOM         =        1000
+ NUMBER OF EIGEN MODES SOUGHT              =          21
+ NUMBER OF RESIDUAL-MASS MODES SOUGHT      =           0
+ NUMBER OF SUBSPACE VECTORS USED           =          20
+
+ RELATIVE CONVERGENCE TOLERANCE            =    1.00E-07
+ FREQUENCY SHIFT  (CENTER) (CYC/TIME)      =     .000000
+ FREQUENCY CUTOFF (RADIUS) (CYC/TIME)      =     .000000
+
+ NUMBER OF EIGEN MODES FOUND               =          21
+ NUMBER OF ITERATIONS PERFORMED            =          21
+
+
+ R E S P O N S E - S P E C T R U M   A N A L Y S I S                    20:00:04
+
+ NUMBER OF SPEC ANALYSES PERFORMED         =           6
+
+
+ J O I N T   O U T P U T                                                20:00:04
+
+ G L O B A L   F O R C E   B A L A N C E   R E L A T I V E   E R R O R S
+
+ PERCENT FORCE AND MOMENT ERROR AT THE ORIGIN, IN GLOBAL COORDINATES
+
+    LOAD          FX          FY          FZ          MX          MY          MZ
+SELF        0.007762    0.001370    5.70E-14    0.000442    0.000999    0.011667
+SDEAD       0.007064    0.011446    1.23E-13    2.56E-10    2.71E-13    0.010632
+PART        0.003913    0.021902    4.70E-14    5.00E-14    1.86E-14    0.005874
+LL1         0.001681    0.006749    1.04E-13    1.56E-09    9.22E-13    0.002568
+LL2         0.001113    0.003478    4.34E-14    3.51E-14    4.60E-14    0.001665
+LLR         0.001396    0.001276    7.28E-14    5.91E-14    4.27E-14    0.002102
+ELEVATOR     .000000     .000000     .000000     .000000     .000000     .000000
+EX          0.828405    0.124485    2.10E-13    2.53E-12    1.95E-11    2.276662
+EXP         0.977392    0.251954    2.19E-13    4.24E-12    4.55E-12    2.682725
+EXN         0.679409    0.002991    1.88E-13    8.56E-13    1.99E-11    1.868276
+EY          0.139797    3.286535    1.41E-13    4.89E-12    2.16E-12    0.214122
+EYP         0.029830    3.195446    1.27E-13    8.96E-12    2.75E-12    0.043422
+EYN         0.249557    3.377453    1.72E-13    5.24E-12    3.49E-12    0.384831
+EVL         0.201777    0.363963    1.00E-13    3.51E-14    4.91E-14    0.303409
+WALL        0.053998    0.008991    6.81E-14    1.76E-14    5.49E-14    0.081249
+TEMP         .000000     .000000     .000000     .000000     .000000     .000000
+SNOW         .000000     .000000     .000000     .000000     .000000     .000000
+SOIL        5.318018    7.031965    2.49E-15    1.765409    1.362768   15.225837
+SOILXP      1.402359    0.056248    9.93E-16    0.000439    0.111943    1.994030
+SOILXN      0.000158    0.000116    1.89E-16    1.01E-05    0.000479    0.000226
+SOILYP      4.55E-13    3.45E-13    7.50E-16    0.000771    6.73E-06    1.09E-08
+SOILYN      2.323163    2.994427    5.17E-16    0.520064    0.397643    6.706572
+NSELFX      1.697679    0.164031    1.88E-13    0.000284    0.013047    2.335990
+NSELFY      0.100553    2.912356    6.05E-14    0.031967    0.006681    0.138588
+NSDX        1.493422    0.144939    1.81E-13    1.02E-12    6.76E-06    2.610616
+NSDY        0.108506    3.496086    9.66E-14    1.24E-07    8.55E-12    0.024905
+NPARTX      1.135548    0.118702    1.66E-13    1.48E-12    9.59E-12    2.156503
+NPARTY      0.225290    3.391398    9.01E-14    9.20E-12    7.66E-13    0.502594
+NLL1X       3.248943    0.032481    7.11E-14    4.02E-13    4.45E-05    3.267206
+NLL1Y       0.099900    3.647859    1.45E-14    1.03E-06    7.73E-11    1.742528
+NLL2X       1.369012    0.173286    1.65E-13    1.47E-12    7.57E-12    2.390967
+NLL2Y       0.228373    3.470761    8.70E-14    7.18E-12    1.09E-12    0.405929
+NLLRX       0.606175    0.090514    2.50E-13    1.97E-12    1.74E-11    1.754010
+NLLRY       0.170313    2.617634    1.75E-13    4.03E-12    2.00E-12    0.244871
+NELVTX       .000000     .000000     .000000     .000000     .000000     .000000
+NELVTY       .000000     .000000     .000000     .000000     .000000     .000000
+NSNOWX       .000000     .000000     .000000     .000000     .000000     .000000
+NSNOWY       .000000     .000000     .000000     .000000     .000000     .000000
+EXPD        0.973093    0.250947    2.27E-13    4.09E-12    9.16E-12    2.682946
+EXND        0.676427    0.002895    1.85E-13    2.17E-12    1.32E-11    1.868445
+EYPD        0.030041    3.195125    1.30E-13    6.68E-12    3.05E-12    0.043478
+EYND        0.249787    3.377173    1.78E-13    7.03E-12    2.00E-12    0.382837
+TRIBUTAR    0.001587    0.003502    6.53E-14    5.73E-14    2.04E-14    0.002380
+SPX          .000000     .000000     .000000     .000000     .000000     .000000
+SPY          .000000     .000000     .000000     .000000     .000000     .000000
+SPXT         .000000     .000000     .000000     .000000     .000000     .000000
+SPYT         .000000     .000000     .000000     .000000     .000000     .000000
+SPXD         .000000     .000000     .000000     .000000     .000000     .000000
+SPYD         .000000     .000000     .000000     .000000     .000000     .000000
+
+    MODE          FX          FY          FZ          MX          MY          MZ
+       1    0.731746    3.051759    0.000132    2.95E-05    0.000118    1.133435
+       2    0.868247    0.938642    0.000647    0.000890    0.000250    2.369458
+       3    3.740084    3.623252    0.000321    0.000306    7.01E-05    5.684139
+       4    0.784770    3.176994    3.45E-05    7.51E-05    4.32E-05    1.666213
+       5    1.514752    1.940508    5.97E-06    7.80E-05    3.30E-05    2.172632
+       6    3.568155    3.352753    3.23E-05    2.17E-05    1.37E-05    5.416330
+       7    0.460071    3.141396    0.003134    0.007379    0.002066    1.336902
+       8    1.553066    0.888058    0.002183    0.001764    0.000102    2.229698
+       9    3.754240    4.047790    0.000212    0.000639    2.13E-05    5.692838
+      10    0.629580    2.855952    0.000489    0.000737    0.000905    1.836250
+      11    1.528445    0.352349    0.001045    0.000851    0.000247    2.194508
+      12    3.702222    4.108082    0.000472    0.000413    0.000339    5.607133
+      13    0.486481    3.844363    0.003199    0.009303    0.000507    1.420279
+      14    1.508596    0.573062    0.000866    0.000747    0.000101    2.165360
+      15    2.988398    0.996385    0.000114    8.65E-05    8.45E-06    4.523914
+      16    0.369278    3.713499    0.001984    0.010035    0.002369    1.075431
+      17    1.321706    0.112446    0.012097    0.009898    0.001794    1.895709
+      18    3.116470    1.531143    0.004922    0.014151    0.000605    4.711600
+      19    0.229817    0.276105    0.002259    6.97E-05    0.000331    0.330483
+      20    0.261332    3.666050    0.002083    0.002831    0.000501    0.759311
+      21    0.006786    0.020477    0.001133    0.002764    0.000626    0.009942
+
+    SPEC          FX          FY          FZ          MX          MY          MZ
+SPX         0.878920    0.304348    0.000555    0.000776    0.000172    2.315091
+SPY         0.302076    3.229247    0.000599    0.000522    0.000219    0.486531
+SPXT        0.878920    0.304348    0.000555    0.000776    0.000172    2.315091
+SPYT        0.302076    3.229247    0.000599    0.000522    0.000219    0.486531
+SPXD        0.878920    0.304348    0.000555    0.000776    0.000172    2.315091
+SPYD        0.302076    3.229247    0.000599    0.000522    0.000219    0.486531
+
+
+ E L E M E N T   J O I N T - F O R C E   O U T P U T                    20:00:08
+
+ NUMBER OF JOINT  ELEMENTS SAVED           =         653
+ NUMBER OF FRAME  ELEMENTS SAVED           =         830
+ NUMBER OF SHELL  ELEMENTS SAVED           =         455
+
+
+ E L E M E N T   O U T P U T                                            20:00:22
+
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/09/24  20:00:22
+
+
+ Program ETABS Version 9.6.0.0                                   File:MadarD.LOG
+                                                                     
+                                                                       
+
+
+ C E N T E R S   O F   R I G I D I T Y                                  20:00:29
+
+
+ Program ETABS Version 9.6.0.0                                   File:MadarD.LOG
+                                                                     
+                                                                       
+
+
+ B E G I N   A N A L Y S I S                                2026/09/24  20:00:46
+
+ MAXIMUM MEMORY BLOCK SIZE (BYTES)         =      64.000 MB
+
+
+ E L E M E N T   F O R M A T I O N                                      20:00:46
+
+ NUMBER OF JOINT  ELEMENTS FORMED          =         653
+ NUMBER OF SPRING ELEMENTS FORMED          =           0
+
+
+ L O A D   R E - S O L U T I O N                                        20:00:47
+
+ NUMBER OF STATIC LOAD CASES               =          49
+
+
+ E L E M E N T   J O I N T - F O R C E   O U T P U T                    20:00:49
+
+ NUMBER OF JOINT  ELEMENTS SAVED           =         653
+ NUMBER OF FRAME  ELEMENTS SAVED           =         830
+ NUMBER OF SHELL  ELEMENTS SAVED           =         455
+
+
+ A N A L Y S I S   C O M P L E T E                          2026/09/24  20:01:03
