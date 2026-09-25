@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "9_7_4_madard",
+      "label": "MadarD.V",
+      "file_type": "code",
+      "source_file": "9.7.4/MadarD.V",
+      "source_location": "L1",
+      "confidence_score": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "id": "main",
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "main_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "pkg_etabs_exploration",
+      "label": "etabs-exploration",
+      "file_type": "code",
+      "type": "package",
+      "ecosystem": "python",
+      "source_file": "pyproject.toml",
+      "source_location": "L1",
+      "version": "0.1.0",
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "main",
+      "target": "main_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "extracted_sources": [
+    "/Users/amiryarmohamadi/etabs-exploration/9.7.4/MadarD.V",
+    "/Users/amiryarmohamadi/etabs-exploration/main.py",
+    "/Users/amiryarmohamadi/etabs-exploration/pyproject.toml"
+  ]
+}

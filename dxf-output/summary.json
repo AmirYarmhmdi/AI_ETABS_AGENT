@@ -1,0 +1,191 @@
+{
+  "file": "STR-01-Rev2.dxf",
+  "dxf_version": "AC1018",
+  "modelspace_entities": 36701,
+  "layouts": 3,
+  "layers": 238,
+  "blocks": 4367,
+  "insunits": 4,
+  "entity_types": {
+    "LWPOLYLINE": 11679,
+    "LINE": 10895,
+    "TEXT": 5639,
+    "MTEXT": 3233,
+    "DIMENSION": 1983,
+    "LEADER": 1170,
+    "ELLIPSE": 1040,
+    "INSERT": 504,
+    "HATCH": 212,
+    "CIRCLE": 178,
+    "ARC": 92,
+    "SPLINE": 38,
+    "POINT": 26,
+    "SOLID": 12
+  },
+  "top_layers": {
+    "SAZE_DRAWINGS": 30066,
+    "IranSaze Layer": 3864,
+    "0": 1287,
+    "6": 309,
+    "Rebars_Layer": 286,
+    "4": 258,
+    "2": 152,
+    "3": 101,
+    "TEXT": 68,
+    "POS": 64,
+    "Level": 49,
+    "BAR": 47,
+    "1": 36,
+    "Profiles_Layer": 32,
+    "Dimensions_Layer": 12,
+    "Titles_Layer": 11,
+    "Beam": 10,
+    "ARMATOR": 8,
+    "B2": 8,
+    "dim": 7
+  },
+  "top_block_references": {
+    "SAZE-CIR-COL": 165,
+    "BUBLE-SE": 54,
+    "SAZE-DOUNOT": 54,
+    "CE": 47,
+    "SAZE-REC-TIE135": 16,
+    "C4060": 13,
+    "_Oblique": 12,
+    "Sheet 2": 11,
+    "BEAM": 10,
+    "LI-BE-CO-TOP": 8,
+    "STR_Axes_Revised": 7,
+    "sadASDasdads": 6,
+    "wp-seg1": 6,
+    "A$C6DEC1723": 4,
+    "C4070": 4,
+    "SAZE-CROSSTIE90-135": 4,
+    "*U1598": 4,
+    "wp-pin": 4,
+    "wp-support": 4,
+    "SAZE-REC-COL": 4
+  },
+  "text_samples": [
+    {
+      "handle": "F5E91",
+      "type": "MTEXT",
+      "layer": "SAZE_DRAWINGS",
+      "text": "ARCHITECTURE"
+    },
+    {
+      "handle": "F5E94",
+      "type": "MTEXT",
+      "layer": "SAZE_DRAWINGS",
+      "text": "STRUCTURE"
+    },
+    {
+      "handle": "11A872",
+      "type": "TEXT",
+      "layer": "2",
+      "text": "1\\1"
+    },
+    {
+      "handle": "11A873",
+      "type": "TEXT",
+      "layer": "2",
+      "text": "0"
+    },
+    {
+      "handle": "11A87F",
+      "type": "TEXT",
+      "layer": "TEXT",
+      "text": "-"
+    },
+    {
+      "handle": "11A882",
+      "type": "TEXT",
+      "layer": "SAZE_DRAWINGS",
+      "text": "%%UFoundation Formwork Plan"
+    },
+    {
+      "handle": "11A883",
+      "type": "TEXT",
+      "layer": "SAZE_DRAWINGS",
+      "text": "Scale 1:100"
+    },
+    {
+      "handle": "11A916",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A917",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A918",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A919",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A91A",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A91B",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A91C",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A91D",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A91E",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A91F",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A920",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A921",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    },
+    {
+      "handle": "11A922",
+      "type": "TEXT",
+      "layer": "Level",
+      "text": "W-1"
+    }
+  ]
+}
