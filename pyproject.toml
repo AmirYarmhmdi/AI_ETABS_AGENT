@@ -1,7 +1,7 @@
 [project]
 name = "etabs-exploration"
 version = "0.1.0"
-description = "Add your description here"
+description = "Tools for inspecting ETABS exports and DXF structural drawings."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
